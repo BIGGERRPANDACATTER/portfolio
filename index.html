@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作品集 · 独立开发</title>
+<style>
+  :root{
+    --bg:#0f1115;
+    --bg2:#161a22;
+    --card:#1b202b;
+    --card2:#202634;
+    --line:#2a3140;
+    --ink:#e8eaf0;
+    --muted:#9aa3b2;
+    --red:#e5442c;
+    --blue:#5b8cff;
+    --gold:#e0b54a;
+    --green:#3ecf8e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    background:var(--bg);color:var(--ink);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(15,17,21,.82);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-weight:700;font-size:17px;letter-spacing:.5px}
+  .brand em{font-style:normal;color:var(--blue)}
+  .navlinks{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+  .navlinks a:hover{color:var(--ink)}
+
+  .hero{padding:88px 0 56px;text-align:center}
+  .hero .kicker{display:inline-block;font-size:12px;letter-spacing:3px;color:var(--blue);
+    border:1px solid var(--line);border-radius:999px;padding:6px 16px;margin-bottom:22px}
+  h1{font-size:44px;font-weight:800;line-height:1.2;letter-spacing:-.5px}
+  h1 .accent{background:linear-gradient(120deg,var(--red),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{max-width:660px;margin:20px auto 0;color:var(--muted);font-size:16px}
+  .hero .stats{margin-top:34px;display:flex;gap:32px;justify-content:center;flex-wrap:wrap}
+  .hero .stats div{text-align:center}
+  .hero .stats b{display:block;font-size:26px;font-weight:800}
+  .hero .stats span{font-size:12px;color:var(--muted);letter-spacing:1px}
+
+  section{padding:40px 0}
+  .sec-title{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+  .sec-title .bar{width:4px;height:22px;background:linear-gradient(180deg,var(--red),var(--gold));border-radius:2px}
+  .sec-title h2{font-size:22px;font-weight:700}
+  .sec-title .cnt{font-size:12px;color:var(--muted);margin-left:auto}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:22px;display:flex;flex-direction:column;gap:14px;
+    transition:transform .15s ease,border-color .15s ease;
+  }
+  .card:hover{transform:translateY(-3px);border-color:#3a4355}
+  .card .top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+  .card h3{font-size:17px;font-weight:700}
+  .card .sub{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .tag{font-size:11px;padding:3px 10px;border-radius:6px;white-space:nowrap;flex-shrink:0}
+  .tag.desktop{background:rgba(91,140,255,.14);color:var(--blue)}
+  .tag.web{background:rgba(62,207,142,.14);color:var(--green)}
+  .tag.mini{background:rgba(229,68,44,.14);color:var(--red)}
+  .tag.embedded{background:rgba(224,181,74,.14);color:var(--gold)}
+  .hl{list-style:none;display:flex;flex-direction:column;gap:8px;flex:1}
+  .hl li{position:relative;padding-left:16px;font-size:13.5px;color:#c3c9d4}
+  .hl li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;
+    background:linear-gradient(135deg,var(--red),var(--gold));border-radius:2px}
+  .hl li b{color:var(--ink);font-weight:600}
+  .card .tech{font-size:11.5px;color:var(--muted);font-family:"Cascadia Code",Consolas,monospace;
+    padding-top:12px;border-top:1px solid var(--line)}
+
+  footer{border-top:1px solid var(--line);margin-top:48px;padding:34px 0;text-align:center;color:var(--muted);font-size:13px}
+  footer .note{font-size:12px;margin-top:8px;color:#6b7383}
+
+  @media(max-width:640px){
+    h1{font-size:32px}
+    .navlinks{display:none}
+    .grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">作品集 <em>·</em> 独立开发</div>
+    <div class="navlinks">
+      <a href="#apps">作品</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero wrap">
+  <div class="kicker">PORTFOLIO</div>
+  <h1>独立开发的作品<span class="accent">集</span></h1>
+  <p>从跨境电商训练、终身学习，到电商与小程序的独立开发——涵盖产品设计、前后端实现与交付的完整闭环。</p>
+  <div class="stats">
+    <div><b>8</b><span>软件作品</span></div>
+    <div><b>4</b><span>平台形态</span></div>
+    <div><b>全栈</b><span>独立完成</span></div>
+  </div>
+</div>
+
+<section id="apps" class="wrap">
+  <div class="sec-title"><div class="bar"></div><h2>作品亮点</h2><div class="cnt">按产品方向</div></div>
+  <div class="grid">
+
+    <div class="card">
+      <div class="top"><div><h3>赛练舱 ContestCoach</h3><div class="sub">跨境电商比赛训练助手</div></div><span class="tag desktop">桌面 · Web</span></div>
+      <ul class="hl">
+        <li>覆盖 <b>S0–S9 全赛程</b>的一体化训练台，从开工、清单到学习计划闭环</li>
+        <li><b>四大业务模块</b>：上货文案、采购估算、选品评分、截图取表（OCR）</li>
+        <li>单机离线运行，数据本地存储，<b>367 项自动化测试</b>护航稳定</li>
+      </ul>
+      <div class="tech">Python · Streamlit · SQLite · FastAPI</div>
+    </div>
+
+    <div class="card">
+      <div class="top"><div><h3>ARC 终身学习系统</h3><div class="sub">终身自主学习平台</div></div><span class="tag web">Web · 移动</span></div>
+      <ul class="hl">
+        <li>浏览器 App + API <b>双端架构</b>，前后端独立可扩展</li>
+        <li><b>手机录音、电脑同步、离线重开</b>的学习闭环</li>
+        <li>私有加密通道多设备同步，学习记录不落第三方</li>
+      </ul>
+      <div class="tech">TypeScript · Node.js · 多端同步</div>
+    </div>
+
+    <div class="card">
+      <div class="top"><div><h3>道文化电商</h3><div class="sub">双市场文化商品店</div></div><span class="tag web">Web · 小程序</span></div>
+      <ul class="hl">
+        <li><b>国内 + 海外双市场</b>一体化，一套代码服务两类客群</li>
+        <li>API + 前台 + 管理后台 + 小程序 <b>全套打通</b></li>
+        <li>支付方式、汇率、类目按市场自动适配</li>
+      </ul>
+      <div class="tech">Next.js · TypeORM · PostgreSQL · 小程序</div>
+    </div>
+
+    <div class="card">
+      <div class="top"><div><h3>校园生活小程序</h3><div class="sub">一站式校园服务</div></div><span class="tag mini">小程序</span></div>
+      <ul class="hl">
+        <li><b>美团风格</b>：店铺点单、跑腿代取、好评榜、兑换码四大场景</li>
+        <li>「平台派单 + 抽成」的<b>跑腿商业模式</b>，比例后台可配</li>
+        <li>云开发后端<b>免运维、免备案</b>，上线即用</li>
+      </ul>
+      <div class="tech">微信原生小程序 · 云函数 · 云数据库</div>
+    </div>
+
+    <div class="card">
+      <div class="top"><div><h3>CardputerZero 助手</h3><div class="sub">口袋电脑三合一工具</div></div><span class="tag embedded">嵌入式</span></div>
+      <ul class="hl">
+        <li>在 <b>512MB 精简设备</b>上运行，<b>纯标准库零依赖</b></li>
+        <li>下载中心 · 购物比价 · 学习助手 <b>三合一</b></li>
+        <li>320×170 小屏与 46 键键盘的<b>深度适配</b></li>
+      </ul>
+      <div class="tech">Python 标准库 · TUI · aarch64</div>
+    </div>
+
+    <div class="card">
+      <div class="top"><div><h3>折光工作台·光谱版</h3><div class="sub">视觉交付工作台</div></div><span class="tag desktop">桌面</span></div>
+      <ul class="hl">
+        <li>自建<b>光谱视觉设计体系</b>：光谱 / 朱红 / 钴蓝 / 米黄纸 / 套准线</li>
+        <li>客户应用改版与<b>视觉试审</b>的一体化交付流程</li>
+        <li>版本化交付与<b>一键回滚</b>的工程保障</li>
+      </ul>
+      <div class="tech">桌面应用 · 视觉设计体系</div>
+    </div>
+
+    <div class="card">
+      <div class="top"><div><h3>折光密码库·光谱版</h3><div class="sub">自托管密码管理器</div></div><span class="tag desktop">桌面</span></div>
+      <ul class="hl">
+        <li><b>本地自托管</b>，数据不出本机，零第三方依赖</li>
+        <li>解锁屏 · TOTP · 弱密码/重复检测 · 密码生成 <b>全套</b></li>
+        <li>沿用折光视觉基因，独立桌面程序交付</li>
+      </ul>
+      <div class="tech">HTML · pywebview · 自托管后端</div>
+    </div>
+
+    <div class="card">
+      <div class="top"><div><h3>黄金屋工作室</h3><div class="sub">长篇小说创作 · 拆书</div></div><span class="tag desktop">桌面</span></div>
+      <ul class="hl">
+        <li><b>长篇小说创作 + 拆书</b>一体化的桌面工作台</li>
+        <li>面向写作流程的<b>结构化工具</b>，非通用编辑器</li>
+        <li>单文件打包发布，开箱即用</li>
+      </ul>
+      <div class="tech">桌面应用</div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>独立开发作品集 · 2026</div>
+    <div class="note">全部作品独立完成设计、开发与交付</div>
+  </div>
+</footer>
+</body>
+</html>
